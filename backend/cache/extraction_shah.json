@@ -1,0 +1,329 @@
+{
+ "note": "HOSPITAL ADMISSION NOTE\n\nPatient: Mr. Shah\nAge: 64 years\nReason for admission: Shortness of breath and diaphoresis\n\nHISTORY OF PRESENTING ILLNESS\nMr. Shah is a 64-year-old man presenting with acute onset of shortness of breath and profuse sweating that began approximately 3 hours prior to presentation while walking to his car. He reports associated nausea and lightheadedness but denies chest pain or pressure. Over the preceding week, he has experienced increasing fatigue and exertional dyspnea.\n\nHe denies fever, cough, orthopnea, leg swelling, or recent infectious symptoms. He has no known history of myocardial infarction or coronary revascularization.\n\nPAST MEDICAL HISTORY\n- Type 2 diabetes mellitus, diagnosed 15 years ago\n- Chronic kidney disease, stage G3b (baseline creatinine 160–180 µmol/L)\n- Hypertension\n- Dyslipidemia\n- Peripheral arterial disease\n- Obesity\n- Obstructive sleep apnea on CPAP\n- Gastroesophageal reflux disease\n\nHOME MEDICATIONS\nPerindopril 4 mg PO daily\nAmlodipine 10 mg PO daily\nBisoprolol 5 mg PO daily\nIndapamide 1.25 mg PO daily\nMetformin 500 mg PO BID\nEmpagliflozin 10 mg PO daily\nSemaglutide 1 mg SC weekly\nInsulin glargine 24 units SC nightly\nAtorvastatin 40 mg PO nightly\nAcetylsalicylic acid 81 mg PO daily\nPantoprazole 40 mg PO daily\n\nAllergies: No known drug allergies.\n\nSocial history: Lives with his wife and is independent in activities of daily living. Former smoker with a 30-pack-year history, quit 5 years ago. Occasional alcohol consumption.\n\nFamily history: Father died of myocardial infarction at age 58.\n\nINITIAL VITAL SIGNS\nBlood pressure: 148/92 mmHg\nHeart rate: 98 beats/min\nRespiratory rate: 24 breaths/min\nTemperature: 36.5 °C\nSpO₂: 94% on room air\nWeight: 94 kg\nBMI: 32.5 kg/m²\n\nPHYSICAL EXAMINATION\nAlert and oriented, diaphoretic, and mildly tachypneic. Regular heart rhythm with normal S1 and S2 and no murmurs. JVP not elevated. Mild bibasilar inspiratory crackles. Abdomen soft and non-tender. No peripheral edema. Diminished pedal pulses bilaterally.\n\nINITIAL LABORATORY RESULTS\nHemoglobin: 118 g/L\nWhite blood cell count: 10.8 × 10⁹/L\nPlatelet count: 264 × 10⁹/L\nSodium: 136 mmol/L\nPotassium: 4.8 mmol/L\nChloride: 103 mmol/L\nBicarbonate: 22 mmol/L\nUrea: 13.8 mmol/L\nCreatinine: 186 µmol/L\nEstimated GFR: 34 mL/min/1.73 m²\nRandom blood glucose: 12.4 mmol/L\nMagnesium: 0.82 mmol/L\nCalcium: 2.28 mmol/L\nAlbumin: 38 g/L\nALT: 32 U/L\nAST: 46 U/L\nHigh-sensitivity troponin I: 185 ng/L\nNT-proBNP: 1,240 ng/L\nLactate: 1.8 mmol/L\n\nOTHER INVESTIGATIONS\nECG: Normal sinus rhythm at 96 beats/min. T-wave inversions and pathological Q waves. No ST-segment elevation. No previous ECG available for comparison.\n\nChest X-ray: Mild pulmonary vascular congestion. No focal consolidation or pleural effusion.\n\nRepeat high-sensitivity troponin I at 3 hours: 342 ng/L.\n",
+ "model": "command-a-03-2025",
+ "raw": {
+  "age": {
+   "evidence": "Age: 64 years",
+   "value": 64
+  },
+  "sex": {
+   "evidence": "Patient: Mr. Shah",
+   "value": "M"
+  },
+  "comorbidities": [
+   {
+    "evidence": "Type 2 diabetes mellitus, diagnosed 15 years ago",
+    "category": "Diabetes"
+   },
+   {
+    "evidence": "Chronic kidney disease, stage G3b (baseline creatinine 160–180 µmol/L)",
+    "category": "Chronic kidney disease"
+   },
+   {
+    "evidence": "Peripheral arterial disease",
+    "category": "Peripheral vascular disease"
+   }
+  ],
+  "admission_reasons": [
+   {
+    "evidence": "Reason for admission: Shortness of breath and diaphoresis",
+    "category": "Shortness of breath"
+   },
+   {
+    "evidence": "Reason for admission: Shortness of breath and diaphoresis",
+    "category": "Sweating"
+   },
+   {
+    "evidence": "He reports associated nausea and lightheadedness",
+    "category": "Nausea"
+   },
+   {
+    "evidence": "He reports associated nausea and lightheadedness",
+    "category": "Lightheadedness"
+   },
+   {
+    "evidence": "Over the preceding week, he has experienced increasing fatigue and exertional dyspnea.",
+    "category": "Fatigue or weakness"
+   },
+   {
+    "evidence": "Over the preceding week, he has experienced increasing fatigue and exertional dyspnea.",
+    "category": "Reduced exercise tolerance"
+   }
+  ],
+  "chest_pain": {
+   "evidence": "He reports associated nausea and lightheadedness but denies chest pain or pressure.",
+   "status": "denied"
+  },
+  "troponin": [
+   {
+    "evidence": "High-sensitivity troponin I: 185 ng/L",
+    "value": 185,
+    "hours_after_first": 0
+   },
+   {
+    "evidence": "Repeat high-sensitivity troponin I at 3 hours: 342 ng/L.",
+    "value": 342,
+    "hours_after_first": 3
+   }
+  ],
+  "labs": [
+   {
+    "evidence": "Creatinine: 186 µmol/L",
+    "test": "creatinine",
+    "value": 186
+   },
+   {
+    "evidence": "Random blood glucose: 12.4 mmol/L",
+    "test": "glucose",
+    "value": 12.4
+   },
+   {
+    "evidence": "Hemoglobin: 118 g/L",
+    "test": "haemoglobin",
+    "value": 118
+   },
+   {
+    "evidence": "Potassium: 4.8 mmol/L",
+    "test": "potassium",
+    "value": 4.8
+   },
+   {
+    "evidence": "Sodium: 136 mmol/L",
+    "test": "sodium",
+    "value": 136
+   },
+   {
+    "evidence": "Urea: 13.8 mmol/L",
+    "test": "urea",
+    "value": 13.8
+   },
+   {
+    "evidence": "White blood cell count: 10.8 × 10⁹/L",
+    "test": "wbc",
+    "value": 10.8
+   }
+  ],
+  "vitals": [
+   {
+    "evidence": "Blood pressure: 148/92 mmHg",
+    "type": "sbp",
+    "value": 148
+   },
+   {
+    "evidence": "Blood pressure: 148/92 mmHg",
+    "type": "dbp",
+    "value": 92
+   },
+   {
+    "evidence": "Heart rate: 98 beats/min",
+    "type": "hr",
+    "value": 98
+   },
+   {
+    "evidence": "Respiratory rate: 24 breaths/min",
+    "type": "respiratory_rate",
+    "value": 24
+   },
+   {
+    "evidence": "Temperature: 36.5 °C",
+    "type": "temperature",
+    "value": 36.5
+   }
+  ],
+  "ecg": {
+   "rhythm": {
+    "evidence": "ECG: Normal sinus rhythm at 96 beats/min.",
+    "value": "Normal sinus"
+   },
+   "st_segment": {
+    "evidence": "No ST-segment elevation.",
+    "value": "Normal"
+   },
+   "t_wave": {
+    "evidence": "T-wave inversions",
+    "value": "Inverted"
+   },
+   "q_wave": {
+    "evidence": "pathological Q waves",
+    "value": "Pathological"
+   }
+  },
+  "imaging": [
+   {
+    "evidence": "Chest X-ray: Mild pulmonary vascular congestion.",
+    "category": "X-ray"
+   }
+  ],
+  "complaint_text": "Mr. Shah is a 64-year-old man presenting with acute onset of shortness of breath and profuse sweating that began approximately 3 hours prior to presentation while walking to his car. He reports associated nausea and lightheadedness but denies chest pain or pressure. Over the preceding week, he has experienced increasing fatigue and exertional dyspnea.\n\nHe denies fever, cough, orthopnea, leg swelling, or recent infectious symptoms. He has no known history of myocardial infarction or coronary revascularization.",
+  "not_used": [
+   {
+    "evidence": "Hypertension",
+    "label": "Hypertension",
+    "value": "Hypertension",
+    "reason": "Not one of the model's comorbidities",
+    "priority": "headline"
+   },
+   {
+    "evidence": "Dyslipidemia",
+    "label": "Dyslipidemia",
+    "value": "Dyslipidemia",
+    "reason": "Not one of the model's comorbidities",
+    "priority": "headline"
+   },
+   {
+    "evidence": "Obesity",
+    "label": "Obesity",
+    "value": "Obesity",
+    "reason": "Not one of the model's comorbidities",
+    "priority": "headline"
+   },
+   {
+    "evidence": "Obstructive sleep apnea on CPAP",
+    "label": "Obstructive sleep apnea",
+    "value": "Obstructive sleep apnea",
+    "reason": "Not one of the model's comorbidities",
+    "priority": "more"
+   },
+   {
+    "evidence": "Gastroesophageal reflux disease",
+    "label": "Gastroesophageal reflux disease",
+    "value": "Gastroesophageal reflux disease",
+    "reason": "Not one of the model's comorbidities",
+    "priority": "more"
+   },
+   {
+    "evidence": "Former smoker with a 30-pack-year history, quit 5 years ago.",
+    "label": "Smoking history",
+    "value": "Former smoker with a 30-pack-year history, quit 5 years ago.",
+    "reason": "No smoking category in the model",
+    "priority": "headline"
+   },
+   {
+    "evidence": "Father died of myocardial infarction at age 58.",
+    "label": "Family history",
+    "value": "Father died of myocardial infarction at age 58.",
+    "reason": "No family history category in the model",
+    "priority": "headline"
+   },
+   {
+    "evidence": "SpO₂: 94% on room air",
+    "label": "SpO2",
+    "value": "94%",
+    "reason": "Not one of the model's vitals",
+    "priority": "headline"
+   },
+   {
+    "evidence": "Weight: 94 kg",
+    "label": "Weight",
+    "value": "94 kg",
+    "reason": "Not one of the model's vitals",
+    "priority": "more"
+   },
+   {
+    "evidence": "BMI: 32.5 kg/m²",
+    "label": "BMI",
+    "value": "32.5 kg/m²",
+    "reason": "Not one of the model's vitals",
+    "priority": "headline"
+   },
+   {
+    "evidence": "Platelet count: 264 × 10⁹/L",
+    "label": "Platelet count",
+    "value": "264 × 10⁹/L",
+    "reason": "Not one of the model's lab tests",
+    "priority": "more"
+   },
+   {
+    "evidence": "Chloride: 103 mmol/L",
+    "label": "Chloride",
+    "value": "103 mmol/L",
+    "reason": "Not one of the model's lab tests",
+    "priority": "more"
+   },
+   {
+    "evidence": "Bicarbonate: 22 mmol/L",
+    "label": "Bicarbonate",
+    "value": "22 mmol/L",
+    "reason": "Not one of the model's lab tests",
+    "priority": "more"
+   },
+   {
+    "evidence": "Magnesium: 0.82 mmol/L",
+    "label": "Magnesium",
+    "value": "0.82 mmol/L",
+    "reason": "Not one of the model's lab tests",
+    "priority": "more"
+   },
+   {
+    "evidence": "Calcium: 2.28 mmol/L",
+    "label": "Calcium",
+    "value": "2.28 mmol/L",
+    "reason": "Not one of the model's lab tests",
+    "priority": "more"
+   },
+   {
+    "evidence": "Albumin: 38 g/L",
+    "label": "Albumin",
+    "value": "38 g/L",
+    "reason": "Not one of the model's lab tests",
+    "priority": "more"
+   },
+   {
+    "evidence": "ALT: 32 U/L",
+    "label": "ALT",
+    "value": "32 U/L",
+    "reason": "Not one of the model's lab tests",
+    "priority": "more"
+   },
+   {
+    "evidence": "AST: 46 U/L",
+    "label": "AST",
+    "value": "46 U/L",
+    "reason": "Not one of the model's lab tests",
+    "priority": "more"
+   },
+   {
+    "evidence": "NT-proBNP: 1,240 ng/L",
+    "label": "NT-proBNP",
+    "value": "1,240 ng/L",
+    "reason": "Not one of the model's lab tests",
+    "priority": "headline"
+   },
+   {
+    "evidence": "Lactate: 1.8 mmol/L",
+    "label": "Lactate",
+    "value": "1.8 mmol/L",
+    "reason": "Not one of the model's lab tests",
+    "priority": "more"
+   },
+   {
+    "evidence": "Perindopril 4 mg PO daily\nAmlodipine 10 mg PO daily\nBisoprolol 5 mg PO daily\nIndapamide 1.25 mg PO daily\nMetformin 500 mg PO BID\nEmpagliflozin 10 mg PO daily\nSemaglutide 1 mg SC weekly\nInsulin glargine 24 units SC nightly\nAtorvastatin 40 mg PO nightly\nAcetylsalicylic acid 81 mg PO daily\nPantoprazole 40 mg PO daily",
+    "label": "Medications",
+    "value": "Perindopril 4 mg PO daily\nAmlodipine 10 mg PO daily\nBisoprolol 5 mg PO daily\nIndapamide 1.25 mg PO daily\nMetformin 500 mg PO BID\nEmpagliflozin 10 mg PO daily\nSemaglutide 1 mg SC weekly\nInsulin glargine 24 units SC nightly\nAtorvastatin 40 mg PO nightly\nAcetylsalicylic acid 81 mg PO daily\nPantoprazole 40 mg PO daily",
+    "reason": "No medications category in the model",
+    "priority": "more"
+   },
+   {
+    "evidence": "Allergies: No known drug allergies.",
+    "label": "Allergies",
+    "value": "No known drug allergies.",
+    "reason": "No allergies category in the model",
+    "priority": "more"
+   },
+   {
+    "evidence": "Alert and oriented, diaphoretic, and mildly tachypneic. Regular heart rhythm with normal S1 and S2 and no murmurs. JVP not elevated. Mild bibasilar inspiratory crackles. Abdomen soft and non-tender. No peripheral edema. Diminished pedal pulses bilaterally.",
+    "label": "Physical exam",
+    "value": "Alert and oriented, diaphoretic, and mildly tachypneic. Regular heart rhythm with normal S1 and S2 and no murmurs. JVP not elevated. Mild bibasilar inspiratory crackles. Abdomen soft and non-tender. No peripheral edema. Diminished pedal pulses bilaterally.",
+    "reason": "No physical exam category in the model",
+    "priority": "more"
+   },
+   {
+    "evidence": "No previous ECG available for comparison.",
+    "label": "Previous ECG",
+    "value": "No previous ECG available for comparison.",
+    "reason": "No previous ECG category in the model",
+    "priority": "more"
+   }
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node / build output
+node_modules/
+dist/
+*.tsbuildinfo
+.vite/
+
+# Backend cache: keep the guideline index and Mr. Shah's extraction so a fresh clone runs without
+# rebuilding them through Cohere; leave out notes pasted in while testing.
+backend/cache/*
+!backend/cache/guidelines_chunks.json
+!backend/cache/guidelines_vectors.npy
+!backend/cache/pathway_excerpts.json
+!backend/cache/extraction_shah.json

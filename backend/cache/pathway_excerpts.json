@@ -1,0 +1,150 @@
+{
+ "key": "86212365627e7fbe",
+ "nodes": {
+  "suspected-acs": {
+   "status": "not-found",
+   "query": "diagnosis of acute myocardial infarction: rise and fall of cardiac troponin with symptoms of ischemia",
+   "quotes": [],
+   "bestScore": 0.6039
+  },
+  "ecg-ste": {
+   "status": "retrieved",
+   "query": "obtain and interpret a 12-lead ECG within 10 minutes of first medical contact for STEMI diagnosis",
+   "quotes": [
+    {
+     "sourceId": "ccs-stemi-2019",
+     "page": 4,
+     "text": "We recommend a first medical contact (FMC) to STEMI diagnosis (ECG acquisition and interpretation) time of ≤ 10 minutes (Strong Recommendation, Low- Quality Evidence). 3. We recommend development of a STEMI network of care that incorporates the use of prehospital catheterization laboratory activation, single-call patient transfer protocols, and in-field bypass of non-PCI centres to minimize FMC-to-device times for patients who are treated with PPCI (Strong Recommendation, Moderate-Quality Evidence). 4.",
+     "score": 0.7353
+    },
+    {
+     "sourceId": "ccs-stemi-2019",
+     "page": 6,
+     "text": "Table 3. Reperfusion treatment goals Metric Goal* FMC to diagnosis (ECG acquisition and interpretation) ≤ 10 minutes Diagnosis to catheterization lab activation ≤ 10 minutes Door-in to door-out time for emergency departments ≤ 30 minutes Transport times for interfacility transfers or STEMI patients diagnosed in the field ≤ 60 minutes Time from arrival at catheterization lab to first device activation ≤ 30 minutes Total time from FMC to first device activation (for primary PCI); for non-PCI centres or patients diagnosed in the field ≤ 120 minutes Total time from FMC to first device activation (for primary PCI); for patients presenting to PCI centres ≤ 90 minutes Time from FMC to fibrinolysis ≤ 30 minutes Time from fibrinolysis to coronary angiography < 24 hours ECG, electrocardiogram;",
+     "score": 0.6482
+    }
+   ],
+   "bestScore": 0.7353
+  },
+  "stemi": {
+   "status": "retrieved",
+   "query": "primary PCI reperfusion strategy and first medical contact to device time target",
+   "quotes": [
+    {
+     "sourceId": "ccs-stemi-2019",
+     "page": 9,
+     "text": "Prehospital management of ST-elevation myocardial infarction (STEMI). EMS, emergency medical services; ECG, electrocardiogram; FMC, first medical contact; PCI, percutaneous coronary intervention; PPCI, primary PCI; SaO2, oxygen saturation. 14. For patients with STEMI identified at a nonePCI- capable centre, if primary PCI is used as the default reperfusion strategy, we recommend that STEMI networks target a total FMC-to-device time (including interfacility transfer) of ≤ 120 minutes. Fibrinolytic therapy should be considered if this timeline cannot be achieved (Strong Recommendation, Low-Quality 15.",
+     "score": 0.8322
+    },
+    {
+     "sourceId": "ccs-stemi-2019",
+     "page": 12,
+     "text": "Management of the STEMI Patient at a PCI-Capable Centre The recommendations regarding the procedural aspects of PPCI are summarized in Figure 3. Performance of primary PCI Many large, retrospective observational studies have shown improved, risk-adjusted outcomes among patients who present directly to a PCI-centre with the shortest reperfusion times, including door-to-balloon times of ≤ 90 minutes compared with patients with longer delays.20,141,142 Although some studies have shown a neutral mortality benefitof reduced reperfusion times at the population level,143,144 it has more recently been shown among patients who received PPCI that shorter patient-specific reperfusion is consistently associated with lower mortality rates.142 Contemporary cohort studies have shown that prospectively targeting an FMC-to-device time of ≤ 90 minutes is feasible and is associated with improved outcomes.",
+     "score": 0.81
+    }
+   ],
+   "bestScore": 0.8322
+  },
+  "trop-rising": {
+   "status": "not-found",
+   "query": "serial high-sensitivity troponin rising above the 99th percentile upper reference limit",
+   "quotes": [],
+   "bestScore": 0.5678
+  },
+  "not-rising": {
+   "status": "not-found",
+   "query": "troponin elevation without dynamic change, myocardial injury without infarction",
+   "quotes": [],
+   "bestScore": 0.3041
+  },
+  "nstemi": {
+   "status": "retrieved",
+   "query": "non-ST-elevation myocardial infarction (NSTEMI) classification",
+   "quotes": [
+    {
+     "sourceId": "ccs-ami",
+     "page": 2,
+     "text": "They frequently have a direct effect on medical management and allow for research to be refined. The “universal definition of MI” categorizes MI according to its etiology1: the dichotomization of STEMI vs non-STEMI (NSTEMI), on the basis of electrocardiogram (ECG) changes, helps with risk stratification and management. Other helpful tools include, among others, the Thrombolysis in Myocardial Infarction (TIMI) risk score, the History, ECG, Age, Risk factors, Troponin (HEART) score and the Killip classification. These wellestablished classifications and scores rely on clinical parameters. However, they do not take into account underlying myocardial tissue pathology.",
+     "score": 0.6299
+    }
+   ],
+   "bestScore": 0.6299
+  },
+  "risk-strat": {
+   "status": "retrieved",
+   "query": "stages of myocardial tissue injury severity classification of acute MI",
+   "quotes": [
+    {
+     "sourceId": "ccs-ami",
+     "page": 3,
+     "text": "Expert Consensus Classification: Underlying Principles The CCS classification of acute MI from epicardial coronary atherothrombosis is an expert consensus formed on the basis of cumulative research on acute MI with reperfusion therapy over the past 5 decades. It extends the wavefront paradigm and formulates a new categorization of myocardial ischemia and reperfusion injury into 4 sequential and progressive stages: myocardial edema occurs first, followed by cardiomyocyte necrosis, then MVO, and last, myocardial hemorrhage. (Figs. 1-4) The injury at each stage adds to and builds on the injury of the previous stage, following a sequence of escalating severity.",
+     "score": 0.8511
+    },
+    {
+     "sourceId": "ccs-ami",
+     "page": 4,
+     "text": "CCS stage 3 MI: Cardiomyocyte necrosis combined with MVO At CCS stage 3, the ischemic injury extends beyond cardiomyocyte injury to now involve the myocardial microvasculature resulting in MVO. MVO was first described in the heart by Kloner et al.,8 followed by others.9,11 Ischemic Figure 1. Schematic representation of the 4 stages of the Canadian Cardiovascular Society (CCS) classification of acute atherothrombotic myocardial infarction on a macroscopic heart. CCS stage 1: aborted myocardial infarction (MI) with myocardial edema, and no or minimal cardiomyocyte necrosis. CCS stage 2: MI with cardiomyocyte necrosis, but no microvascular injury. CCS stage 3: MI with microvascular obstruction.",
+     "score": 0.8077
+    }
+   ],
+   "bestScore": 0.8511
+  },
+  "antiplatelet": {
+   "status": "retrieved",
+   "query": "dual antiplatelet therapy with ASA and a P2Y12 inhibitor after acute coronary syndrome",
+   "quotes": [
+    {
+     "sourceId": "ccs-stemi-2019",
+     "page": 8,
+     "text": "Dual antiplatelet therapy for acute STEMI is recommended with acetylsalicylic acid and a P2Y12 receptor antagonist.43,44,76,77 However, it is unclear whether the prehospital administration of these medications confers additional benefits compared with in-hospital administration.",
+     "score": 0.8269
+    },
+    {
+     "sourceId": "ccs-antiplatelet-2023",
+     "page": 9,
+     "text": "The disadvantages are delaying CABG surgery if required, and increasing perioperative bleeding risk in the small percentage of patients who require emergent/urgent CABG surgery. STEMI The 2018 CCS APT guidelines recommend DAPT with ASA81mgdailyandeitherticagrelor90mgtwicedailyor prasugrel 10 mg once daily over clopidogrel 75 mg once daily after STEMI.3 Dedicated studies that evaluated pretreatment 5. We recommend clopidogrel over prasugrel (in addition to ASA) as part of a DAPT regimen for patients with medically managed ACS without coronary revascularization (Strong Recommendation; Moderate- Quality Evidence). 6.",
+     "score": 0.7992
+    }
+   ],
+   "bestScore": 0.8269
+  },
+  "invasive": {
+   "status": "retrieved",
+   "query": "NSTE-ACS planned invasive management, P2Y12 inhibitor pretreatment before coronary angiography",
+   "quotes": [
+    {
+     "sourceId": "ccs-antiplatelet-2023",
+     "page": 12,
+     "text": "Moderate-Quality Evidence). 9. We suggest routine pretreatment with a P2Y12 inhibitor before the procedure in patients who undergo coronary angiography for NSTEACS, if the procedure is expected to occur ≥ 24 hours after admission (Fig. 6; Weak Recommendation; Low- Quality Evidence). Stable Ischemic Heart Disease for Elective PCI 10. We suggest against routine pretreatment with a P2Y12 inhibitor before the procedure in patients who undergo elective coronary angiography for suspected CAD (Fig. 6; Weak Recommendation; Low-Quality Evidence). Values and preferences: We value nonfatal ischemic and major bleeding events equally in this topic.",
+     "score": 0.8153
+    },
+    {
+     "sourceId": "ccs-antiplatelet-2023",
+     "page": 12,
+     "text": "• Pretreatment with P2Y12 inhibitors for NSTEACS depends on local practice and needs to be individualized on the basis of access to a catheterization laboratory.\n• If the suspicion of a coronary anatomy requiring CABG is high before coronary angiography in patients with ACS, it is reasonable to not pretreat with a P2Y12 inhibitor even if the expected delay for the procedure is > 24 hours.\n• Routine preloading with clopidogrel-based DAPT (300 mg) at the time of fibrinolysis (the only P2Y12 inhibitor of choice) and before coronary angiography is usually performed in patients who undergo reperfusion with a pharmacoinvasive approach for STEMI.",
+     "score": 0.8057
+    }
+   ],
+   "bestScore": 0.8153
+  },
+  "secondary": {
+   "status": "retrieved",
+   "query": "after a heart attack: medications, cardiac rehabilitation and follow-up appointments",
+   "quotes": [
+    {
+     "sourceId": "ccs-secondary-prevention",
+     "page": 3,
+     "text": "Your Health after a Heart Attack | 3 Step 1 | Know your Care Plan continued Tell your healthcare team if you do not have a primary care clinician so they can help arrange follow up. Understand next steps if you do not have a primary care clinician. Have prescriptions for your heart medications for three months and enough refills for a full year. Know your medications and how to take them. Ask about any followup tests and appointments with your cardiologist or internist and when they will happen. Confirm the name and location of the cardiac rehabilitation program to which you are referred. Ensure you understand any driving restrictions given by your doctor.",
+     "score": 0.8392
+    },
+    {
+     "sourceId": "ccs-secondary-prevention",
+     "page": 6,
+     "text": "Your Health after a Heart Attack | 6 Step 4 | Go to your Appointments Your family doctor or nurse practitioner will provide important long-term follow-up care to support your physical and emotional well-being after a heart attack. Cardiac rehabilitation is key to a good recovery and includes exercise training, education on heart-healthy living, and counselling. This program usually starts four to six weeks after you leave hospital. Make an appointment to see your family doctor or nurse practitioner (or other healthcare provider recommended by the hospital healthcare team) within 2 weeks of leaving hospital if you have not already done so.",
+     "score": 0.8192
+    }
+   ],
+   "bestScore": 0.8392
+  }
+ }
+}
