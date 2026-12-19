@@ -33,7 +33,8 @@ Every guideline citation carries the verbatim passage, source title and page (`g
 Every Cohere call has a 20 s timeout and 2 retries (backoff; longer after a 429; Cohere's intermittent
 422 "no valid response" is retried too). If a generation call keeps failing, the fallback model is tried
 once for that call. Anything still failing returns **HTTP 503** `{detail, fallback: true}` so the
-frontend can show cached or mock content; model-only endpoints (`/predict`, `/whatif`, timeline,
+frontend can show cached or mock content. For a Cohere trial key (10 calls a minute), set
+`COHERE_CALLS_PER_MIN=9` in `.env`: calls then queue instead of failing with 429. Model-only endpoints (`/predict`, `/whatif`, timeline,
 decision lab) never call Cohere. Exceptions to the 20 s timeout: extraction (120 s, a whole note into
 ~30 cited fields) and translation, which is split into blocks translated in parallel so each call stays short.
 
@@ -63,12 +64,15 @@ On start the server warms up in the background (`GET /health` → `warm: true` w
 - **Pathway excerpts** (~20 s): one retrieval per node, cached in `cache/pathway_excerpts.json`.
 - **Mr. Shah's extraction**: cached in `cache/extraction_shah.json` (verified field by field; re-run with
   `?refresh=true`).
-- **Default explanations** for Mr. Shah (clinician and patient, English), in memory.
+- **Default explanations** for Mr. Shah (clinician and patient, English), in memory: only with
+  `WARM_EXPLAIN=1`, because they take about 20 Cohere calls.
 
 New notes from `POST /patients` are extracted in ~25 s and cached in `cache/extraction_<id>.json`; the id
 is derived from the note text, so the same note always maps to the same patient, also after a restart.
 
-`cache/` is gitignored; delete it to rebuild everything.
+The guideline index, pathway excerpts and Mr. Shah's extraction are committed, so a fresh clone starts
+without calling Cohere; other files in `cache/` (notes pasted in while testing) are gitignored. Delete
+`cache/` to rebuild everything.
 
 ## API
 

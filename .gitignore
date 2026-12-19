@@ -21,3 +21,7 @@ backend/cache/*
 !backend/cache/guidelines_vectors.npy
 !backend/cache/pathway_excerpts.json
 !backend/cache/extraction_shah.json
+
+# Working prompts (kept locally, not published)
+MI_Watch_UI_prompt.md
+MI_Watch_redesign_prompts.md
